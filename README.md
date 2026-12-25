@@ -20,7 +20,11 @@ Bachelor of Science with Honours in Data Science | 2022–2026
 <br clear="left">
 
 ## Research
-Joint first author of From distance to gravitation: A new perspective for improving classification, clustering, and sampling. Journal of King Saud University Computer and Information Sciences, 2026. https://doi.org/10.1007/s44443-026-00540-w
-## Kaggle Competition
 
-[BYU - Locating Bacterial Flagellar Motors 2025](https://www.kaggle.com/competitions/byu-locating-bacterial-flagellar-motors-2025) — Bronze medal · 85th of 1,136 teams
+[From distance to gravitation: A new perspective for improving classification, clustering, and sampling](https://doi.org/10.1007/s44443-026-00540-w)<br>
+Joint first author · Journal of King Saud University Computer and Information Sciences, 2026.
+
+## Kaggle
+
+[BYU - Locating Bacterial Flagellar Motors 2025](https://www.kaggle.com/competitions/byu-locating-bacterial-flagellar-motors-2025)<br>
+[Bronze Medal · 85/1,136 teams](https://www.kaggle.com/certification/competitions/jiaruicao7/byu-locating-bacterial-flagellar-motors-2025)
