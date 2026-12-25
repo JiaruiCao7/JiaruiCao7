@@ -1,4 +1,4 @@
-# Jerry Cao
+# Jiarui (Jerry) Cao
 
 Biomedical Informatics · Data Science · Machine Learning
 
