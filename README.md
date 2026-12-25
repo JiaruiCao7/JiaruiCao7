@@ -10,11 +10,15 @@ Biomedical Informatics · Data Science · Machine Learning
 
 **National University of Singapore**<br>
 MSc in Biomedical Informatics, Analytics Track | 2026–present
+<br clear="left">
 
 <img align="left" src="https://thumb.wikimedia.org/wikipedia/en/thumb/f/fd/Hong_Kong_Baptist_University_logo.svg/500px-Hong_Kong_Baptist_University_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Hong Kong Baptist University emblem" width="48">
 
 **Hong Kong Baptist University**<br>
 Bachelor of Science with Honours in Data Science | 2022–2026
+
+<br clear="left">
+
 ## Research
 Joint first author of From distance to gravitation: A new perspective for improving classification, clustering, and sampling. Journal of King Saud University Computer and Information Sciences, 2026. https://doi.org/10.1007/s44443-026-00540-w
 ## Methods & tools
